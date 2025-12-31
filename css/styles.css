@@ -1,0 +1,16 @@
+body {
+    font-family: Tahoma;
+    direction: rtl;
+    padding: 20px;
+}
+
+nav a {
+    margin-left: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+input, button {
+    margin: 5px 0;
+    padding: 5px;
+}

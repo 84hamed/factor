@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>مدیریت مشتریان</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">🏠 صفحه اصلی</a>
+</nav>
+
+<h2>ثبت / ویرایش مشتری</h2>
+
+<input type="hidden" id="customerId">
+
+<label>کد مشتری:</label>
+<input type="text" id="code">
+
+<label>نام مشتری:</label>
+<input type="text" id="name">
+
+<label>شماره تماس:</label>
+<input type="text" id="phone">
+
+<br>
+<button onclick="saveCustomer()">ذخیره مشتری</button>
+
+<hr>
+
+<h3>لیست مشتریان</h3>
+
+<table border="1" width="100%">
+    <thead>
+        <tr>
+            <th>کد</th>
+            <th>نام</th>
+            <th>تماس</th>
+            <th>عملیات</th>
+        </tr>
+    </thead>
+    <tbody id="customerList"></tbody>
+</table>
+
+<script src="js/customers.js"></script>
+</body>
+</html>
